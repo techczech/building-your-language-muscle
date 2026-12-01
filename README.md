@@ -86,3 +86,7 @@ This project uses an **ES Module** architecture with `importmap` in `index.html`
     *   `AICoach.tsx`: Chat interface.
     *   `ShareModal.tsx`: Canvas-based image generator.
     *   `AuditTool.tsx`, `SprintBuilder.tsx`, `GoalTuner.tsx`: Interactive AI tools.
+
+## Hosting (since 1 Dec 2026)
+
+The Cloudflare Pages project for buildingyourlanguagemuscle.edutools.fyi and buildingyourlanguagemuscle.dominiklukes.net was deleted on 1 Dec 2026. The hostname is now served, at the same origin, by a host-router Worker in `techczech/edutools.fyi` from an exact copy of the last release in `hosting/host-router/hosts/languagemuscle/`. To publish a new release, replace that folder with the new build and deploy the Worker, as described in that repo's `docs/host-router.md`. Do not run `wrangler pages deploy`.
